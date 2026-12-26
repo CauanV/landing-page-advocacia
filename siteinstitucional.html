@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monteiro & Associados | Advocacia Especializada</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; color: #1e293b; background: #f8fafc; line-height: 1.6; }
+    header { background: #0f172a; color: #fff; padding: 18px 8%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1e293b; }
+    .logo { font-family: 'Playfair Display', serif; font-size: 1.45rem; font-weight: 700; letter-spacing: 0.5px; }
+    .logo span { color: #d4af37; }
+    nav a { color: #cbd5e1; text-decoration: none; margin-left: 26px; font-size: 0.95rem; font-weight: 500; }
+    .btn-top { background: #d4af37; color: #0f172a !important; padding: 10px 20px; border-radius: 6px; font-weight: 700; }
+
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fff; padding: 80px 8%; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center; }
+    .badge { display: inline-block; background: rgba(212, 175, 55, 0.15); color: #d4af37; padding: 6px 14px; border-radius: 20px; font-size: 0.82rem; font-weight: 600; margin-bottom: 18px; border: 1px solid rgba(212, 175, 55, 0.3); }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: 2.7rem; line-height: 1.2; margin-bottom: 20px; }
+    .hero p { color: #cbd5e1; font-size: 1.08rem; margin-bottom: 32px; max-width: 560px; }
+    .cta-group { display: flex; gap: 16px; flex-wrap: wrap; }
+    .btn-primary { background: #16a34a; color: #fff; padding: 15px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1rem; box-shadow: 0 10px 25px rgba(22, 163, 74, 0.3); }
+    .btn-secondary { border: 1px solid #475569; color: #fff; padding: 15px 26px; border-radius: 8px; text-decoration: none; font-weight: 500; }
+
+    .hero-card { background: #1e293b; border: 1px solid #334155; padding: 30px; border-radius: 12px; }
+    .hero-card h3 { color: #d4af37; margin-bottom: 14px; font-size: 1.15rem; }
+    .hero-card ul { list-style: none; }
+    .hero-card li { padding: 10px 0; border-bottom: 1px solid #334155; font-size: 0.95rem; color: #e2e8f0; }
+    .hero-card li:last-child { border-bottom: none; }
+
+    .stats { background: #fff; padding: 36px 8%; display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; border-bottom: 1px solid #e2e8f0; }
+    .stat-item h2 { font-family: 'Playfair Display', serif; font-size: 2.1rem; color: #0f172a; }
+    .stat-item p { color: #64748b; font-size: 0.92rem; }
+
+    .services { padding: 70px 8%; }
+    .section-title { text-align: center; margin-bottom: 48px; }
+    .section-title h2 { font-family: 'Playfair Display', serif; font-size: 2.1rem; color: #0f172a; margin-bottom: 10px; }
+    .section-title p { color: #64748b; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .card { background: #fff; padding: 30px; border-radius: 10px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04); }
+    .card-icon { width: 44px; height: 44px; background: #0f172a; color: #d4af37; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; margin-bottom: 18px; }
+    .card h3 { margin-bottom: 10px; color: #0f172a; }
+    .card p { color: #475569; font-size: 0.95rem; }
+
+    .cta-banner { background: #0f172a; color: #fff; margin: 20px 8% 70px; padding: 50px; border-radius: 14px; text-align: center; }
+    .cta-banner h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 14px; }
+    .cta-banner p { color: #cbd5e1; margin-bottom: 28px; }
+
+    footer { background: #090d16; color: #94a3b8; text-align: center; padding: 26px 8%; font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MONTEIRO <span>&</span> ASSOCIADOS</div>
+    <nav>
+      <a href="#areas">Áreas de Atuação</a>
+      <a href="#sobre">O Escritório</a>
+      <a href="#contato" class="btn-top">Falar no WhatsApp</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <span class="badge">ATENDIMENTO ONLINE EM TODO O BRASIL</span>
+      <h1>Defesa jurídica estratégica com agilidade e transparência.</h1>
+      <p>Soluções jurídicas personalizadas em Direito Trabalhista, Previdenciário e Empresarial. Analisamos o seu caso com sigilo absoluto e orientação clara desde o primeiro contato.</p>
+      <div class="cta-group">
+        <a href="#contato" class="btn-primary">Agendar Consulta pelo WhatsApp</a>
+        <a href="#areas" class="btn-secondary">Conhecer Áreas de Atuação</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Por que escolher nosso escritório?</h3>
+      <ul>
+        <li>✓ Atendimento direto com advogado especialista</li>
+        <li>✓ Acompanhamento processual em tempo real</li>
+        <li>✓ Reuniões online por videoconferência ou WhatsApp</li>
+        <li>✓ Análise preliminar rápida e sem burocracia</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat-item"><h2>+1.200</h2><p>Clientes atendidos com excelência</p></div>
+    <div class="stat-item"><h2>12 Anos</h2><p>De experiência jurídica comprovada</p></div>
+    <div class="stat-item"><h2>98%</h2><p>De satisfação em avaliações</p></div>
+  </section>
+
+  <section class="services" id="areas">
+    <div class="section-title">
+      <h2>Áreas de Atuação</h2>
+      <p>Atuação especializada focada na proteção dos seus direitos e patrimônio.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-icon">01</div>
+        <h3>Direito Trabalhista</h3>
+        <p>Cálculos rescisórios, horas extras, reconhecimento de vínculo, assédio moral e defesa integral dos direitos do trabalhador.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">02</div>
+        <h3>Direito Previdenciário</h3>
+        <p>Planejamento de aposentadoria, revisão de benefícios, auxílio-doença e BPC/LOAS junto ao INSS e Justiça Federal.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">03</div>
+        <h3>Direito Civil e Contratos</h3>
+        <p>Elaboração e revisão de contratos, indenizações, cobranças e resolução rápida de conflitos patrimoniais.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner" id="contato">
+    <h2>Precisa de orientação jurídica imediata?</h2>
+    <p>Clique no botão abaixo e fale diretamente com nossa equipe pelo WhatsApp.</p>
+    <a href="#" class="btn-primary">Iniciar Atendimento Agora</a>
+  </section>
+
+  <footer>
+    © 2026 Monteiro & Associados Advocacia • Todos os direitos reservados • OAB/MG 00.000
+  </footer>
+</body>
+</html>
